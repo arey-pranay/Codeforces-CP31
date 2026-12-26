@@ -11,10 +11,10 @@ public class Main{
       TreeSet<Integer> valid = new TreeSet<>();
       for(int i =0;i<n;i++){ 
         // 4 = 2 => 100. 8 = 3 => 1000
-        arr[i] = sc.nextInt();
-        valid.add(arr[i]);
+        int x = sc.nextInt();
+        valid.add(x);
 
-        freq[Integer.numberOfTrailingZeros(arr[i])]++;
+        freq[Integer.numberOfTrailingZeros(x)]++;
       }  
       int height = 0;
       while(n>0){
